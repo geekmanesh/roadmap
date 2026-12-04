@@ -10,3 +10,11 @@
 - TypeScript
 - NestJS
 - Javascript
+- VIM
+- Docker
+- Alloy
+- Grafana
+- Prometheus
+- SSH
+- Gitlab / Gitlab CI/CD
+
