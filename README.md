@@ -37,10 +37,10 @@ This repository helps me:
 
 ## Current Interests
 
-- Backend Engineering
-- Software Architecture
+- DevOps Engineering
+- System Design
 - Linux
-- API Design
+- Automations
 
 ---
 
